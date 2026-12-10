@@ -1,0 +1,7 @@
+Scenario,Cost_Mean_Lakhs,Cost_SD_Lakhs,Cost_Per_Shipment_INR,Fill_Rate_Pct,OTIF_SLA_Mean_Pct,OTIF_SLA_SD_Pct,Cycle_Mean_Hrs,Cycle_P95_Hrs,WH_Util_Pct,Fleet_Util_Pct,Avg_Backlog_Units
+S0: Baseline Operations (Current SOP),355.13,0.74,87.33,99.82,95.34,2.01,15.56,21.96,72.1,82.8,38.0
+S1: +25% Festive Surge (Unadjusted),560.36,64.79,110.11,99.79,40.67,5.76,78.21,127.88,89.9,99.9,12467.0
+S2: Surge + Safety Stock Only (z=2.33),578.1,72.75,113.38,99.95,39.36,5.8,82.57,135.57,90.2,99.8,13443.0
+"S3: Surge + Flex Capacity (+4 Lines, +7 Trucks)",446.66,1.1,87.74,99.95,90.01,3.0,17.59,27.59,72.3,84.3,123.0
+S4: Monsoon Highway & Port Disruption,369.69,5.44,86.57,99.7,50.22,4.22,27.83,44.74,82.3,93.9,701.0
+S5: Recommended Hybrid Policy (All-Weather),453.59,0.78,89.15,99.92,94.52,2.42,16.06,22.99,70.2,80.2,52.0
